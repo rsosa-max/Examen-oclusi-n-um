@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Examen de oclusión, segunda parte · ESEST</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0}
+body{min-height:100vh;background:linear-gradient(160deg,#f7faff 0%,#e9f1fc 50%,#d5e5f9 100%);padding:24px 0}
+#oc2-tarjeta{font-family:"Geist",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#0f1e33;max-width:760px;margin:16px auto;padding:0 12px;box-sizing:border-box;line-height:1.5}
+#oc2-tarjeta *{box-sizing:border-box}
+#oc2-tarjeta .oc2-card{background:#ffffff;border:1px solid #dfe8f4;border-radius:24px;padding:28px 24px;box-shadow:0 18px 40px -22px rgba(20,60,120,.35)}
+#oc2-tarjeta .oc2-eyebrow{color:#5a6b80;font-size:14px;margin:0 0 4px}
+#oc2-tarjeta .oc2-title{font-family:"Bricolage Grotesque","Geist",Arial,sans-serif;font-weight:800;font-size:32px;letter-spacing:-.03em;line-height:1;color:#0c2a57;margin:0 0 14px}
+#oc2-tarjeta .oc2-tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
+#oc2-tarjeta .oc2-tags li{background:#f1f5fa;border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:500;color:#33465f}
+#oc2-tarjeta .oc2-choose{font-family:"Bricolage Grotesque","Geist",Arial,sans-serif;font-weight:700;font-size:21px;letter-spacing:-.01em;color:#0c2a57;margin:0 0 12px}
+#oc2-tarjeta .oc2-grid{display:flex;flex-wrap:wrap;gap:14px;margin:0 0 22px}
+#oc2-tarjeta a.oc2-prog{flex:1 1 260px;display:block;text-decoration:none;border-radius:20px;padding:22px 22px 20px;color:#ffffff !important;box-shadow:0 10px 24px -14px rgba(0,0,0,.45)}
+#oc2-tarjeta a.oc2-prog:hover{filter:brightness(1.08)}
+#oc2-tarjeta a.oc2-prog:focus-visible{outline:4px solid #8fbdf0;outline-offset:3px}
+#oc2-tarjeta .oc2-cd{background:#1d5bb8}
+#oc2-tarjeta .oc2-td{background:#0f7a57}
+#oc2-tarjeta .oc2-for{display:block;font-size:14px;font-weight:500;opacity:.9}
+#oc2-tarjeta .oc2-name{display:block;font-family:"Bricolage Grotesque","Geist",Arial,sans-serif;font-weight:800;font-size:34px;letter-spacing:-.03em;line-height:1;margin:4px 0 18px}
+#oc2-tarjeta .oc2-go{display:block;background:#ffffff;border-radius:12px;padding:12px 14px;text-align:center;font-weight:600;font-size:16px}
+#oc2-tarjeta .oc2-cd .oc2-go{color:#1d5bb8}
+#oc2-tarjeta .oc2-td .oc2-go{color:#0f7a57}
+#oc2-tarjeta .oc2-warn{background:#fbeadc;color:#7a3a10;border-radius:14px;padding:12px 16px;font-size:15px;margin:0 0 20px}
+#oc2-tarjeta .oc2-warn b{color:#5c2a08}
+#oc2-tarjeta .oc2-steps{margin:0;padding:0;list-style:none;counter-reset:oc2}
+#oc2-tarjeta .oc2-steps li{counter-increment:oc2;display:flex;gap:12px;align-items:flex-start;padding:6px 0;font-size:15.5px}
+#oc2-tarjeta .oc2-steps li::before{content:counter(oc2);flex:none;width:26px;height:26px;border-radius:50%;background:#e2ecfa;color:#0c2a57;font-weight:700;font-size:14px;display:inline-flex;align-items:center;justify-content:center}
+#oc2-tarjeta .oc2-foot{font-size:13px;color:#5a6b80;margin:14px 0 0}
+</style>
+</head>
+<body>
+<div id="oc2-tarjeta">
+  <div class="oc2-card">
+    <p class="oc2-eyebrow">Oclusión · Escuela de Ciencias Estomatológicas</p>
+    <p class="oc2-title">Examen de oclusión, segunda parte</p>
+    <ul class="oc2-tags">
+      <li>40 reactivos</li><li>Opción múltiple</li><li>Un solo intento</li><li>Comprobante en PDF</li>
+    </ul>
+
+    <p class="oc2-choose">Elige el examen de tu programa</p>
+    <div class="oc2-grid">
+      <a class="oc2-prog oc2-cd" href="examen-oclusion-p2-cirujano-dentista.html">
+        <span class="oc2-for">Solo para alumnos de</span>
+        <span class="oc2-name">Cirujano Dentista</span>
+        <span class="oc2-go">Abrir examen →</span>
+      </a>
+      <a class="oc2-prog oc2-td" href="examen-oclusion-p2-tecnico-dental.html">
+        <span class="oc2-for">Solo para alumnos de</span>
+        <span class="oc2-name">Técnico Dental</span>
+        <span class="oc2-go">Abrir examen →</span>
+      </a>
+    </div>
+
+    <p class="oc2-warn"><b>Revisa antes de entrar.</b> Si abres el examen del otro programa y lo envías, gastarás tu único intento en el examen equivocado.</p>
+
+    <ol class="oc2-steps">
+      <li>Abre el examen de tu programa y escribe tu nombre completo y tu matrícula.</li>
+      <li>Responde los 40 reactivos. Aparecen en orden aleatorio y tu avance se guarda en el dispositivo.</li>
+      <li>Al terminar, envía el examen. Solo puedes enviarlo una vez.</li>
+      <li>Descarga tu comprobante en PDF y súbelo en la actividad de la plataforma.</li>
+    </ol>
+  </div>
+</div>
+</body>
+</html>
